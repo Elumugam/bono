@@ -1,0 +1,26 @@
+{
+  "overview": "BONO is a production-ready AI-powered Legal Case Management Platform for India. It supports three roles — Admin, Lawyer, and User — each with dedicated dashboards and workflows. The platform features a fully in-system AI legal assistant for Indian law, lawyer registration and approval flows, case filing and assignment, BONO Lawyer Cards, multilingual support (English and Tamil), voice chat, and comprehensive admin tools including analytics, helpline management, and case filing links. All data is stored and managed in the Motoko canister backend on Internet Computer.",
+  "features": [
+    "AI-powered Indian law chatbot (no external API, structured IPC/CrPC responses)",
+    "Three-role system: Admin, Lawyer, User with dedicated dashboards",
+    "Lawyer registration → Pending → Admin approve/reject flow",
+    "BONO Lawyer Card creation and role-based visibility",
+    "Case filing, assignment, and tracking",
+    "Admin analytics, helpline management, and case filing links",
+    "Multilingual support (English and Tamil) with voice chat",
+    "Fully responsive mobile-first design with hamburger navigation",
+    "Real-time data via canister polling",
+    "Secure session management with localStorage token validation"
+  ],
+  "category": "productivity",
+  "tags": [
+    "legal",
+    "case-management",
+    "india",
+    "ai-chatbot",
+    "multilingual",
+    "admin-dashboard",
+    "role-based-access"
+  ],
+  "last_updated": "2026-05-04T11:03:12.891Z"
+}
